@@ -1,0 +1,134 @@
+---
+title: "How to Configure Rooms by Inspection Type and Add-On Services"
+description: "Customize default areas and rooms for inspection types and add-on services, and automatically prepare inspections based on the services selected."
+icon: "list-check"
+---
+
+InspectIQ lets you customize the default Areas / Rooms for each Inspection Type and Add-On Service offered by your business.
+
+When a new inspection is created, InspectIQ automatically combines the configured areas for the selected inspection type and its selected add-on services.
+
+## Video Tutorial
+
+<video controls playsInline preload="metadata" className="w-full aspect-video rounded-xl" src="/videos/How-to-Configure-Rooms-by-Inspection-Type-and-Add-On-Services.mp4"></video>
+
+## Access Inspection Setup
+
+1. Select **Settings** from the main navigation.
+2. Select **Business Settings**.
+3. Select **Inspection Setup**.
+4. Expand **Default Areas / Rooms by Inspection Type & Service**.
+
+## Understand the Area / Room Library
+
+The **Area / Room Library** contains reusable areas, rooms and their associated checklist items.
+
+Before assigning a new area to an inspection type or service, make sure that it exists in your Area / Room Library.
+
+To create a new area:
+
+1. Expand **Area / Room Library**.
+2. Select **Add Area / Room**.
+3. Enter the area name and select an appropriate Area Group.
+4. Configure any applicable checklist items.
+5. Save the new area.
+
+## Configure an Inspection Type
+
+1. Expand **Default Areas / Rooms by Inspection Type & Service**.
+2. Select an inspection type, such as **General Home Inspection**.
+3. Review the existing default Areas / Rooms.
+4. Select **Add Area / Room** to include additional areas from your library.
+5. Rename, remove or reorder areas as required.
+6. Select **Save Defaults**.
+
+Each inspection type can have its own customized list of default areas.
+
+## Configure an Add-On Service
+
+1. Open the **Inspection Type / Add-On Service** dropdown.
+2. Select the applicable add-on service.
+3. Select **Add Area / Room**.
+4. Choose the relevant areas from your existing Area / Room Library.
+5. Add the selected areas.
+6. Select **Save Defaults**.
+
+For example, a **Septic & Well** service could include:
+
+- Septic Tank
+- Septic Drain Field
+- Septic Distribution System
+- Well
+- Well Pump & Pressure System
+- Water Treatment System
+- Water Quality & Supply
+
+A **Pool** service could include:
+
+- Pool Structure
+- Pool Deck & Surroundings
+- Pool Equipment
+- Pool Heating System
+- Pool Electrical & Lighting
+- Pool Safety & Enclosures
+- Pool Water & Circulation
+
+<Tip>
+  Configure only the areas relevant to each add-on service. InspectIQ combines these with the default areas from the selected inspection type when creating a new inspection.
+</Tip>
+
+## Add an Inspection Type or Service
+
+Select **\+ Add Inspection Type / Service** to create a new inspection type or service.
+
+Once it is available, select it from the dropdown and configure its default Areas / Rooms.
+
+You can also use the following configuration options:
+
+- **Copy from another service** — Use an existing configuration as a starting point.
+- **Reset to InspectIQ Defaults** — Restore the InspectIQ default configuration, where available.
+
+## Automatically Combine Areas / Rooms
+
+When creating a Work Order:
+
+1. Select the appropriate **Inspection Type**.
+2. Select any applicable services under **Services Needed (Add-Ons)**.
+3. Complete the Work Order workflow.
+4. Open the newly created inspection.
+
+InspectIQ automatically includes the configured areas from the inspection type and selected add-on services.
+
+For example:
+
+| Configuration | Areas |
+| --- | --: |
+| General Home Inspection | 19 |
+| Pool Add-On Service | 7 |
+| Combined Inspection | 26 |
+
+The actual number of areas depends on your saved configurations.
+
+## Customize an Individual Inspection
+
+You can still customize an individual inspection after it has been created.
+
+Select **Add Area / Room** within the inspection workspace to add an existing library area or create a custom area for that particular inspection.
+
+These changes do not modify your business-wide default configuration.
+
+<Note>
+  Changes to your default Areas / Rooms apply to future inspections only. Existing inspections retain their current areas and checklist snapshots.
+</Note>
+
+## Related Articles
+
+<CardGroup cols={2}>
+  <Card title="Inspection Setup" icon="gear" href="/business-settings/inspection-setup">
+    Configure your inspection defaults, area library, categories and severity definitions.
+  </Card>
+
+  <Card title={"Areas & Rooms"} icon="list" href="/inspections/area-overviews">
+    Learn how to navigate and customize areas within an individual inspection.
+  </Card>
+</CardGroup>
